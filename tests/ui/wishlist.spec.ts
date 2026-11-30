@@ -34,7 +34,7 @@ test.describe('Wishlist Module - High Risk Regression Tests', () => {
     test('DWS-WISH-003: Add multiple products to wishlist', async () => {
       await wishlist.addMultipleProductsToWishlist([
         '/black-white-diamond-heart',
-        '/create-it-yourself-jewelry'
+        '/diamond-tennis-bracelet'
       ]);
       await wishlist.verifyWishlistHasItems(2);
       await wishlist.verifyWishlistCountInHeader(2);

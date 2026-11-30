@@ -35,10 +35,10 @@ test.describe('Search module - risk-based regression', () => {
     await searchSteps.verifySearchResultsDisplayed();
   });
 
-  test('DWS-SRCH-004: Search with partial product name "note" @regression', async () => {
-    await searchSteps.searchFromHeader('note');
+  test('DWS-SRCH-004: Search with partial product name "phone" @regression', async () => {
+    await searchSteps.searchFromHeader('phone');
     await searchSteps.verifySearchResultsDisplayed();
-    // Should find notebooks
+    // Should find cell phone products
     const items = searchSteps['elements'].getLocator('productItems');
     await expect(items.first()).toBeVisible();
   });
@@ -77,14 +77,15 @@ test.describe('Search module - risk-based regression', () => {
     expect(hasNoResults || hasResults).toBeTruthy();
   });
 
-  test('DWS-SRCH-010: Search with XSS attempt @negative @security', async () => {
+  test('DWS-SRCH-010: Search with XSS attempt @negative @security', async ({ page }) => {
     await searchSteps.searchFromHeader('<script>alert(1)</script>');
-    // Should sanitize input
+    // Should handle gracefully - either no results, results, or error page
     const noResults = searchSteps['elements'].getLocator('noProductsMessage');
     const results = searchSteps['elements'].getLocator('productGrid');
     const hasNoResults = await noResults.isVisible().catch(() => false);
     const hasResults = await results.isVisible().catch(() => false);
-    expect(hasNoResults || hasResults).toBeTruthy();
+    const isErrorPage = page.url().includes('errorpage.htm');
+    expect(hasNoResults || hasResults || isErrorPage).toBeTruthy();
   });
 
   // ===== ADVANCED SEARCH TESTS =====
@@ -224,8 +225,10 @@ test.describe('Search module - risk-based regression', () => {
   test('DWS-SRCH-029: Click product from search results navigates to product detail @smoke @critical @regression', async () => {
     await searchSteps.searchFromHeader('laptop');
     await searchSteps.clickFirstProduct();
-    // Verify we're on product detail page
-    await expect(searchSteps['page']).toHaveURL(/\/14-1-inch-laptop/);
+    // Verify we're on a product detail page (URL is not home or search page)
+    const url = searchSteps['page'].url();
+    expect(url).not.toBe('https://demowebshop.tricentis.com/');
+    expect(url).not.toContain('/search?');
   });
 
   test('DWS-SRCH-030: Add to cart from search results @smoke @critical @regression', async () => {

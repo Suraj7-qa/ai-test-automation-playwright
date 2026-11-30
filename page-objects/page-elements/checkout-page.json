@@ -290,97 +290,73 @@
     },
     "shippingFirstName": {
       "locator": "#ShippingNewAddress_FirstName",
-      "strategy": "label",
-      "name": "First name:",
-      "exact": true,
+      "strategy": "css",
       "type": "textbox",
       "description": "Shipping first name"
     },
     "shippingLastName": {
       "locator": "#ShippingNewAddress_LastName",
-      "strategy": "label",
-      "name": "Last name:",
-      "exact": true,
+      "strategy": "css",
       "type": "textbox",
       "description": "Shipping last name"
     },
     "shippingEmail": {
       "locator": "#ShippingNewAddress_Email",
-      "strategy": "label",
-      "name": "Email:",
-      "exact": true,
+      "strategy": "css",
       "type": "textbox",
       "description": "Shipping email"
     },
     "shippingCompany": {
       "locator": "#ShippingNewAddress_Company",
-      "strategy": "label",
-      "name": "Company:",
-      "exact": true,
+      "strategy": "css",
       "type": "textbox",
       "description": "Shipping company name"
     },
     "shippingCountry": {
       "locator": "#ShippingNewAddress_CountryId",
-      "strategy": "label",
-      "name": "Country:",
-      "exact": true,
+      "strategy": "css",
       "type": "select",
       "description": "Shipping country"
     },
     "shippingState": {
       "locator": "#ShippingNewAddress_StateProvinceId",
-      "strategy": "label",
-      "name": "State / province:",
-      "exact": true,
+      "strategy": "css",
       "type": "select",
       "description": "Shipping state or province"
     },
     "shippingCity": {
       "locator": "#ShippingNewAddress_City",
-      "strategy": "label",
-      "name": "City:",
-      "exact": true,
+      "strategy": "css",
       "type": "textbox",
       "description": "Shipping city"
     },
     "shippingAddress1": {
       "locator": "#ShippingNewAddress_Address1",
-      "strategy": "label",
-      "name": "Address 1:",
-      "exact": true,
+      "strategy": "css",
       "type": "textbox",
       "description": "Shipping address line 1"
     },
     "shippingAddress2": {
       "locator": "#ShippingNewAddress_Address2",
-      "strategy": "label",
-      "name": "Address 2:",
-      "exact": true,
+      "strategy": "css",
       "type": "textbox",
       "description": "Shipping address line 2"
     },
     "shippingZip": {
       "locator": "#ShippingNewAddress_ZipPostalCode",
-      "strategy": "label",
-      "name": "Zip / postal code:",
-      "exact": true,
+      "strategy": "css",
       "type": "textbox",
       "description": "Shipping ZIP or postal code"
     },
     "shippingPhone": {
       "locator": "#ShippingNewAddress_PhoneNumber",
-      "strategy": "label",
-      "name": "Phone number:",
-      "exact": true,
+      "strategy": "css",
       "type": "textbox",
       "description": "Shipping phone number"
     },
     "shippingFax": {
       "locator": "#ShippingNewAddress_FaxNumber",
-      "strategy": "label",
-      "name": "Fax number:",
-      "exact": true,
+      "strategy": "css",
       "type": "textbox",
       "description": "Shipping fax number"
     },
@@ -425,13 +401,13 @@
       "description": "2nd Day Air shipping method"
     },
     "shippingMethodContinueButton": {
-      "locator": "#shipping-method-buttons-container .new-address-next-step-button",
+      "locator": "#shipping-method-buttons-container .shipping-method-next-step-button, #shipping-method-buttons-container input[value='Continue'], #co-shipping-method-form input[value='Continue']",
       "type": "button",
       "description": "Continue from shipping method"
     },
     "paymentMethodHeading": {
-      "locator": "#payment-method .step-title",
-      "fallbackLocators": ["#payment-method .title", "#payment-method"],
+      "locator": "#checkout-step-payment-method .step-title, #opc-payment_method .step-title, #checkout-step-payment-method .title, #opc-payment_method .title",
+      "fallbackLocators": ["#checkout-step-payment-method", "#opc-payment_method"],
       "type": "region",
       "description": "Payment method step"
     },
@@ -468,13 +444,13 @@
       "description": "Purchase Order payment method"
     },
     "paymentMethodContinueButton": {
-      "locator": "#payment-method-buttons-container .new-address-next-step-button",
+      "locator": "#payment-method-buttons-container .new-address-next-step-button, #payment-method-buttons-container .payment-method-next-step-button, #payment-method-buttons-container input[value='Continue']",
       "type": "button",
       "description": "Continue from payment method"
     },
     "paymentInfoHeading": {
-      "locator": "#payment-info .step-title",
-      "fallbackLocators": ["#payment-info .title", "#payment-info"],
+      "locator": "#checkout-step-payment-info .step-title, #opc-payment_info .step-title, #checkout-step-payment-info .title, #opc-payment_info .title",
+      "fallbackLocators": ["#checkout-step-payment-info", "#opc-payment_info"],
       "type": "region",
       "description": "Payment information step"
     },
@@ -486,130 +462,124 @@
     },
     "creditCardType": {
       "locator": "#CreditCardType",
-      "strategy": "label",
-      "name": "Credit card type:",
-      "exact": true,
+      "fallbackLocators": ["select[name='CreditCardType']", "select[id='CreditCardType']"],
+      "strategy": "css",
       "type": "select",
       "description": "Credit card type selector"
     },
     "creditCardHolderName": {
       "locator": "#CardholderName",
-      "strategy": "label",
-      "name": "Cardholder name:",
-      "exact": true,
+      "fallbackLocators": ["input[name='CardholderName']", "input[id='CardholderName']"],
+      "strategy": "css",
       "type": "textbox",
       "description": "Credit card holder name"
     },
     "creditCardNumber": {
       "locator": "#CardNumber",
-      "strategy": "label",
-      "name": "Card number:",
-      "exact": true,
+      "fallbackLocators": ["input[name='CardNumber']", "input[id='CardNumber']"],
+      "strategy": "css",
       "type": "textbox",
       "description": "Credit card number"
     },
     "creditCardExpirationMonth": {
       "locator": "#ExpireMonth",
-      "strategy": "label",
-      "name": "Expire month:",
-      "exact": true,
+      "fallbackLocators": ["select[name='ExpireMonth']", "select[id='ExpireMonth']"],
+      "strategy": "css",
       "type": "select",
       "description": "Credit card expiration month"
     },
     "creditCardExpirationYear": {
       "locator": "#ExpireYear",
-      "strategy": "label",
-      "name": "Expire year:",
-      "exact": true,
+      "fallbackLocators": ["select[name='ExpireYear']", "select[id='ExpireYear']"],
+      "strategy": "css",
       "type": "select",
       "description": "Credit card expiration year"
     },
     "creditCardCvv": {
       "locator": "#CardCode",
-      "strategy": "label",
-      "name": "Card code:",
-      "exact": true,
+      "fallbackLocators": ["input[name='CardCode']", "input[id='CardCode']"],
+      "strategy": "css",
       "type": "textbox",
       "description": "Credit card CVV code"
     },
     "paymentInfoContinueButton": {
-      "locator": "#payment-info-buttons-container .new-address-next-step-button",
+      "locator": "#payment-info-buttons-container .payment-info-next-step-button, #payment-info-buttons-container .new-address-next-step-button, #payment-info-buttons-container input[value='Continue']",
       "type": "button",
       "description": "Continue from payment information"
     },
     "confirmOrderHeading": {
-      "locator": "#confirm-order .step-title",
-      "fallbackLocators": ["#confirm-order .title", "#confirm-order"],
+      "locator": "#checkout-step-confirm-order .step-title, #opc-confirm_order .step-title, #checkout-step-confirm-order .title, #opc-confirm_order .title",
+      "fallbackLocators": ["#checkout-step-confirm-order", "#opc-confirm_order"],
       "type": "region",
       "description": "Confirm order step"
     },
     "confirmOrderBillingAddress": {
-      "locator": "#confirm-order .billing-address",
-      "fallbackLocators": [".confirm-order .billing-address"],
+      "locator": "#checkout-confirm-order-load .billing-info, .billing-info",
+      "fallbackLocators": ["#checkout-step-confirm-order .billing-info"],
       "type": "text",
       "description": "Billing address in order confirmation"
     },
     "confirmOrderShippingAddress": {
-      "locator": "#confirm-order .shipping-address",
-      "fallbackLocators": [".confirm-order .shipping-address"],
+      "locator": "#checkout-confirm-order-load .shipping-info, .shipping-info",
+      "fallbackLocators": ["#checkout-step-confirm-order .shipping-info"],
       "type": "text",
       "description": "Shipping address in order confirmation"
     },
     "confirmOrderShippingMethod": {
-      "locator": "#confirm-order .shipping-method",
-      "fallbackLocators": [".confirm-order .shipping-method"],
+      "locator": "#checkout-confirm-order-load .order-summary .method-name, .order-summary .method-name, .shipping-info .method-name",
+      "fallbackLocators": ["#checkout-step-confirm-order .shipping-method"],
       "type": "text",
       "description": "Shipping method in order confirmation"
     },
     "confirmOrderPaymentMethod": {
-      "locator": "#confirm-order .payment-method",
-      "fallbackLocators": [".confirm-order .payment-method"],
+      "locator": "#checkout-confirm-order-load .payment-method, .payment-method",
+      "fallbackLocators": ["#checkout-step-confirm-order .payment-method"],
       "type": "text",
       "description": "Payment method in order confirmation"
     },
     "confirmOrderItems": {
-      "locator": "#confirm-order .order-summary tbody tr",
+      "locator": "#checkout-confirm-order-load .order-summary tbody tr, .order-summary tbody tr, .order-summary-content .product",
       "type": "container",
       "description": "Order items in confirmation"
     },
     "confirmOrderSubTotal": {
-      "locator": "#confirm-order .order-summary .subtotal .value",
+      "locator": "#checkout-confirm-order-load .order-summary .subtotal .value, .order-summary .subtotal .value, .subtotal .value",
       "fallbackLocators": [".order-summary .subtotal .value", ".subtotal .value"],
       "type": "text",
       "description": "Order subtotal"
     },
     "confirmOrderShipping": {
-      "locator": "#confirm-order .order-summary .shipping .value",
+      "locator": "#checkout-confirm-order-load .order-summary .shipping .value, .order-summary .shipping .value, .shipping .value",
       "fallbackLocators": [".order-summary .shipping .value", ".shipping .value"],
       "type": "text",
       "description": "Order shipping cost"
     },
     "confirmOrderPaymentFee": {
-      "locator": "#confirm-order .order-summary .payment-fee .value",
+      "locator": "#checkout-confirm-order-load .order-summary .payment-fee .value, .order-summary .payment-fee .value, .payment-fee .value",
       "fallbackLocators": [".order-summary .payment-fee .value", ".payment-fee .value"],
       "type": "text",
       "description": "Payment method additional fee"
     },
     "confirmOrderTax": {
-      "locator": "#confirm-order .order-summary .tax .value",
+      "locator": "#checkout-confirm-order-load .order-summary .tax .value, .order-summary .tax .value, .tax .value",
       "fallbackLocators": [".order-summary .tax .value", ".tax .value"],
       "type": "text",
       "description": "Order tax"
     },
     "confirmOrderDiscount": {
-      "locator": "#confirm-order .order-summary .discount .value",
+      "locator": "#checkout-step-confirm-order, #opc-confirm_order .order-summary .discount .value",
       "fallbackLocators": [".order-summary .discount .value", ".discount .value"],
       "type": "text",
       "description": "Order discount"
     },
     "confirmOrderTotal": {
-      "locator": "#confirm-order .order-summary .total .value",
+      "locator": "#checkout-step-confirm-order, #opc-confirm_order .order-summary .total .value",
       "fallbackLocators": [".order-summary .total .value", ".total .value"],
       "type": "text",
       "description": "Order total"
     },
     "confirmOrderButton": {
-      "locator": "#confirm-order-buttons-container .confirm-order-next-step-button",
+      "locator": "#checkout-step-confirm-order, #opc-confirm_order-buttons-container .confirm-order-next-step-button",
       "strategy": "role",
       "role": "button",
       "name": "Confirm",
@@ -658,35 +628,29 @@
     },
     "couponCodeInput": {
       "locator": ".discount-coupon input[name='discountcouponcode']",
-      "strategy": "label",
-      "name": "Enter your coupon here",
-      "exact": true,
+      "fallbackLocators": ["input[name='discountcouponcode']", "#discountcouponcode"],
+      "strategy": "css",
       "type": "textbox",
       "description": "Coupon code input"
     },
     "applyCouponButton": {
       "locator": ".discount-coupon input[name='applydiscountcouponcode']",
-      "strategy": "role",
-      "role": "button",
-      "name": "Apply coupon",
-      "exact": true,
+      "fallbackLocators": ["input[name='applydiscountcouponcode']"],
+      "strategy": "css",
       "type": "button",
       "description": "Apply coupon button"
     },
     "giftCardInput": {
       "locator": ".gift-card input[name='giftcardcouponcode']",
-      "strategy": "label",
-      "name": "Enter gift card code",
-      "exact": true,
+      "fallbackLocators": ["input[name='giftcardcouponcode']", "#giftcardcouponcode"],
+      "strategy": "css",
       "type": "textbox",
       "description": "Gift card code input"
     },
     "addGiftCardButton": {
       "locator": ".gift-card input[name='applygiftcardcouponcode']",
-      "strategy": "role",
-      "role": "button",
-      "name": "Add gift card",
-      "exact": true,
+      "fallbackLocators": ["input[name='applygiftcardcouponcode']"],
+      "strategy": "css",
       "type": "button",
       "description": "Add gift card button"
     },

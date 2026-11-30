@@ -38,10 +38,10 @@
       "description": "Product full description"
     },
     "productPrice": {
-      "locator": ".prices .price, .product-price .price, .actual-price, .price-value",
+      "locator": ".product-price .actual-price, .prices .actual-price, .actual-price",
       "fallbackLocators": [
-        ".prices .price",
-        ".product-price .price",
+        ".product-price .actual-price",
+        ".prices .actual-price",
         ".actual-price",
         ".price-value"
       ],
@@ -102,13 +102,13 @@
       "description": "Quantity input field"
     },
     "addToCartButton": {
-      "locator": "button[id*='add-to-cart'], button[name*='add-to-cart'], button.add-to-cart-button, button:has-text('Add to cart')",
+      "locator": "input[value='Add to cart']",
       "fallbackLocators": [
+        "input[value='Add to cart']",
         "button[id*='add-to-cart']",
         "button[name*='add-to-cart']",
         ".add-to-cart-button",
-        "button:has-text('Add to cart')",
-        "input[value='Add to cart']"
+        "button:has-text('Add to cart')"
       ],
       "type": "button",
       "description": "Add to cart button"

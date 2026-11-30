@@ -150,41 +150,35 @@
       "description": "Add to cart button on category page"
     },
     "sortByDropdown": {
-      "locator": "select[id*='sort'], select[name*='sort'], .sort-by select",
+      "locator": "select[name='products-orderby']",
       "fallbackLocators": [
         "select[id*='sort']",
         "select[name*='sort']",
         ".sort-by select"
       ],
-      "strategy": "label",
-      "name": "Sort by:",
-      "exact": false,
+      "strategy": "css",
       "type": "select",
       "description": "Sort by dropdown"
     },
     "displayDropdown": {
-      "locator": "select[id*='view'], select[name*='view'], .view-mode select",
+      "locator": "select[name='products-viewmode']",
       "fallbackLocators": [
         "select[id*='view']",
         "select[name*='view']",
         ".view-mode select"
       ],
-      "strategy": "label",
-      "name": "View:",
-      "exact": false,
+      "strategy": "css",
       "type": "select",
       "description": "Display/View as dropdown (Grid/List)"
     },
     "displayPerPageDropdown": {
-      "locator": "select[id*='pagesize'], select[name*='pagesize'], .page-size select",
+      "locator": "select[name='products-pagesize']",
       "fallbackLocators": [
         "select[id*='pagesize']",
         "select[name*='pagesize']",
         ".page-size select"
       ],
-      "strategy": "label",
-      "name": "Display:",
-      "exact": false,
+      "strategy": "css",
       "type": "select",
       "description": "Items per page dropdown"
     },
@@ -247,15 +241,12 @@
       "description": "Sidebar category navigation"
     },
     "sidebarBooksLink": {
-      "locator": ".block-category-navigation a[href='/books'], .block-category-navigation a:has-text('Books')",
+      "locator": ".block-category-navigation a[href='/books']",
       "fallbackLocators": [
         ".block-category-navigation a[href='/books']",
         ".block-category-navigation a:has-text('Books')"
       ],
-      "strategy": "role",
-      "role": "link",
-      "name": "Books",
-      "exact": true,
+      "strategy": "css",
       "type": "link",
       "description": "Books link in sidebar"
     }

@@ -63,8 +63,8 @@
       "description": "Product name link in wishlist"
     },
     "productPrice": {
-      "locator": "td.price, td:contains('00')",
-      "fallbackLocators": [".product-price", "td.unit-price"],
+      "locator": "td.unit-price",
+      "fallbackLocators": [".product-unit-price", "td:has-text('.00')"],
       "strategy": "css",
       "type": "text",
       "description": "Product price in wishlist"
@@ -93,11 +93,9 @@
       "description": "Update wishlist button"
     },
     "addToCartButton": {
-      "locator": "input[value='Add to cart'], button:has-text('Add to cart')",
-      "fallbackLocators": ["button[name='addtocart']", "input[onclick*='addtocart']"],
-      "strategy": "text",
-      "name": "Add to cart",
-      "exact": true,
+      "locator": "input[name='addtocartbutton']",
+      "fallbackLocators": ["input[value='Add to cart']", "button:has-text('Add to cart')"],
+      "strategy": "css",
       "type": "button",
       "description": "Add selected to cart button"
     },
@@ -126,18 +124,16 @@
       "description": "Share wishlist label"
     },
     "wishlistCountHeader": {
-      "locator": "a[href='/wishlist']",
+      "locator": ".header-links a[href='/wishlist']",
       "fallbackLocators": [".wishlist-qty", "span.wishlist-count"],
       "strategy": "css",
       "type": "link",
       "description": "Wishlist count in header"
     },
     "addToWishlistButton": {
-      "locator": "input[value='Add to wishlist'], button:has-text('Add to wishlist')",
-      "fallbackLocators": ["button[onclick*='wishlist']", "input[onclick*='wishlist']"],
-      "strategy": "text",
-      "name": "Add to wishlist",
-      "exact": true,
+      "locator": "input[value='Add to wishlist']",
+      "fallbackLocators": ["input[id^='add-to-wishlist-button']", "button:has-text('Add to wishlist')"],
+      "strategy": "css",
       "type": "button",
       "description": "Add to wishlist button on product page"
     },

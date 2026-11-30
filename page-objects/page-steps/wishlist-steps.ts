@@ -92,7 +92,7 @@ export class WishlistPageSteps {
   }
 
   async verifyWishlistCountInHeader(expectedCount: number): Promise<void> {
-    const headerLink = this.page.locator('a[href="/wishlist"]');
+    const headerLink = this.elements.getLocator('wishlistCountHeader');
     await expect(headerLink).toContainText(`(${expectedCount})`);
   }
 

@@ -16,21 +16,16 @@
     "searchInput": {
       "locator": "input[id='small-searchterms'], input[name='q']",
       "fallbackLocators": ["input[id='small-searchterms']", "input[name='q']", "input[type='search']"],
-      "strategy": "placeholder",
-      "name": "Search store",
-      "exact": false,
+      "strategy": "css",
       "type": "textbox",
-      "description": "Search input field in header"
+      "description": "Search input field in header (on all pages)"
     },
     "searchButton": {
-      "locator": "button[type='submit'], input[value='Search']",
-      "fallbackLocators": ["button[type='submit']", "input[value='Search']", "button:has-text('Search')"],
-      "strategy": "role",
-      "role": "button",
-      "name": "Search",
-      "exact": true,
+      "locator": "input[value='Search'].search-box-button, #small-search-box-form input[value='Search']",
+      "fallbackLocators": ["input[value='Search'].search-box-button", "#small-search-box-form input[value='Search']", "form[action*='search']:not(:has(input[id='As'])) input[value='Search']"],
+      "strategy": "css",
       "type": "button",
-      "description": "Search button"
+      "description": "Search button (header search form)"
     },
     "searchResultsHeading": {
       "locator": "h1:has-text('Search'), .page-title h1, .topic-html-content-header h1",
@@ -49,10 +44,10 @@
       "description": "No products found message"
     },
     "productGrid": {
-      "locator": ".product-grid, .products-grid, .item-grid",
-      "fallbackLocators": [".product-grid", ".products-grid", ".item-grid"],
+      "locator": ".product-grid, .products-grid, .item-grid, .product-list",
+      "fallbackLocators": [".product-grid", ".products-grid", ".item-grid", ".product-list"],
       "type": "container",
-      "description": "Product grid container"
+      "description": "Product grid/list container"
     },
     "productItems": {
       "locator": ".product-grid .item-box, .products-grid .item-box, .item-grid .item-box",
@@ -63,8 +58,7 @@
     "productTitle": {
       "locator": ".product-title a, h2.product-title a",
       "fallbackLocators": [".product-title a", "h2.product-title a"],
-      "strategy": "role",
-      "role": "link",
+      "strategy": "css",
       "type": "link",
       "description": "Product title link"
     },
@@ -121,162 +115,95 @@
       "description": "Add to cart success notification"
     },
     "sortByDropdown": {
-      "locator": "select[id*='sort'], select[name*='sort'], .sort-by select",
-      "fallbackLocators": [
-        "select[id*='sort']",
-        "select[name*='sort']",
-        ".sort-by select"
-      ],
-      "strategy": "label",
-      "name": "Sort by:",
-      "exact": false,
+      "locator": "select[id='products-orderby'], select[name='products-orderby']",
+      "fallbackLocators": ["select[id='products-orderby']", "select[name='products-orderby']", "select[id*='sort']", "select[name*='sort']"],
+      "strategy": "css",
       "type": "select",
       "description": "Sort by dropdown"
     },
     "displayDropdown": {
-      "locator": "select[id*='view'], select[name*='view'], .view-mode select",
-      "fallbackLocators": [
-        "select[id*='view']",
-        "select[name*='view']",
-        ".view-mode select"
-      ],
-      "strategy": "label",
-      "name": "View:",
-      "exact": false,
+      "locator": "select[id='products-viewmode'], select[name='products-viewmode']",
+      "fallbackLocators": ["select[id='products-viewmode']", "select[name='products-viewmode']", "select[id*='view']", "select[name*='view']"],
+      "strategy": "css",
       "type": "select",
       "description": "Display/View as dropdown (Grid/List)"
     },
     "displayPerPageDropdown": {
-      "locator": "select[id*='pagesize'], select[name*='pagesize'], .page-size select",
-      "fallbackLocators": [
-        "select[id*='pagesize']",
-        "select[name*='pagesize']",
-        ".page-size select"
-      ],
-      "strategy": "label",
-      "name": "Display:",
-      "exact": false,
+      "locator": "select[id='products-pagesize'], select[name='products-pagesize']",
+      "fallbackLocators": ["select[id='products-pagesize']", "select[name='products-pagesize']", "select[id*='pagesize']", "select[name*='pagesize']"],
+      "strategy": "css",
       "type": "select",
       "description": "Items per page dropdown"
     },
     "advancedSearchCheckbox": {
-      "locator": "input[id*='advs'], input[name*='advs'], input[type='checkbox']:has(+ label:has-text('Advanced search'))",
-      "fallbackLocators": [
-        "input[id*='advs']",
-        "input[name*='advs']",
-        "input[type='checkbox']:has(+ label:has-text('Advanced search'))",
-        "input[type='checkbox']:has(+ label:has-text('Advanced'))"
-      ],
-      "strategy": "label",
-      "name": "Advanced search",
-      "exact": false,
+      "locator": "input[id='As'], input[name='As']",
+      "fallbackLocators": ["input[id='As']", "input[name='As']", "input[id*='advs']", "input[name*='advs']"],
+      "strategy": "css",
       "type": "checkbox",
       "description": "Advanced search checkbox"
     },
     "categoryDropdown": {
-      "locator": "select[id*='cid'], select[name*='cid'], select[id*='category']",
-      "fallbackLocators": [
-        "select[id*='cid']",
-        "select[name*='cid']",
-        "select[id*='category']",
-        "select[name*='category']"
-      ],
-      "strategy": "label",
-      "name": "Category:",
-      "exact": false,
+      "locator": "select[id='Cid'], select[name='Cid']",
+      "fallbackLocators": ["select[id='Cid']", "select[name='Cid']", "select[id*='cid']", "select[name*='cid']"],
+      "strategy": "css",
       "type": "select",
       "description": "Category filter dropdown"
     },
     "manufacturerDropdown": {
-      "locator": "select[id*='mid'], select[name*='mid'], select[id*='manufacturer']",
-      "fallbackLocators": [
-        "select[id*='mid']",
-        "select[name*='mid']",
-        "select[id*='manufacturer']",
-        "select[name*='manufacturer']"
-      ],
-      "strategy": "label",
-      "name": "Manufacturer:",
-      "exact": false,
+      "locator": "select[id='Mid'], select[name='Mid']",
+      "fallbackLocators": ["select[id='Mid']", "select[name='Mid']", "select[id*='mid']", "select[name*='mid']"],
+      "strategy": "css",
       "type": "select",
       "description": "Manufacturer filter dropdown"
     },
     "priceFromInput": {
-      "locator": "input[id*='pf'], input[name*='pf'], input[id*='pricefrom'], input[name*='pricefrom']",
-      "fallbackLocators": [
-        "input[id*='pf']",
-        "input[name*='pf']",
-        "input[id*='pricefrom']",
-        "input[name*='pricefrom']"
-      ],
-      "strategy": "label",
-      "name": "Price from:",
-      "exact": false,
+      "locator": "input[id='Pf'], input[name='Pf']",
+      "fallbackLocators": ["input[id='Pf']", "input[name='Pf']", "input[id*='pf']", "input[name*='pf']"],
+      "strategy": "css",
       "type": "textbox",
       "description": "Price from input"
     },
     "priceToInput": {
-      "locator": "input[id*='pt'], input[name*='pt'], input[id*='priceto'], input[name*='priceto']",
-      "fallbackLocators": [
-        "input[id*='pt']",
-        "input[name*='pt']",
-        "input[id*='priceto']",
-        "input[name*='priceto']"
-      ],
-      "strategy": "label",
-      "name": "Price to:",
-      "exact": false,
+      "locator": "input[id='Pt'], input[name='Pt']",
+      "fallbackLocators": ["input[id='Pt']", "input[name='Pt']", "input[id*='pt']", "input[name*='pt']"],
+      "strategy": "css",
       "type": "textbox",
       "description": "Price to input"
     },
     "searchInDescriptionCheckbox": {
-      "locator": "input[id*='sid'], input[name*='sid'], input[type='checkbox']:has(+ label:has-text('Search in product descriptions'))",
-      "fallbackLocators": [
-        "input[id*='sid']",
-        "input[name*='sid']",
-        "input[type='checkbox']:has(+ label:has-text('Search in product descriptions'))"
-      ],
-      "strategy": "label",
-      "name": "Search in product descriptions",
-      "exact": false,
+      "locator": "input[id='Sid'], input[name='Sid']",
+      "fallbackLocators": ["input[id='Sid']", "input[name='Sid']", "input[id*='sid']", "input[name*='sid']"],
+      "strategy": "css",
       "type": "checkbox",
       "description": "Search in product descriptions checkbox"
     },
     "searchSubCategoriesCheckbox": {
-      "locator": "input[id*='isc'], input[name*='isc'], input[type='checkbox']:has(+ label:has-text('Automatically search sub categories'))",
-      "fallbackLocators": [
-        "input[id*='isc']",
-        "input[name*='isc']",
-        "input[type='checkbox']:has(+ label:has-text('Automatically search sub categories'))"
-      ],
-      "strategy": "label",
-      "name": "Automatically search sub categories",
-      "exact": false,
+      "locator": "input[id='Isc'], input[name='Isc']",
+      "fallbackLocators": ["input[id='Isc']", "input[name='Isc']", "input[id*='isc']", "input[name*='isc']"],
+      "strategy": "css",
       "type": "checkbox",
       "description": "Automatically search sub categories checkbox"
     },
     "advancedSearchButton": {
-      "locator": "button[type='submit']:has-text('Search'), input[value='Search']:not([id='small-search-box-form']), button:has-text('Search'):not([id*='small'])",
-      "fallbackLocators": [
-        "button[type='submit']:has-text('Search')",
-        "input[value='Search']:not([id='small-search-box-form'])",
-        "button:has-text('Search')"
-      ],
-      "strategy": "role",
-      "role": "button",
-      "name": "Search",
-      "exact": true,
+      "locator": "input[value='Search'].search-button, form[action*='search']:has(input[id='As']) input[value='Search']",
+      "fallbackLocators": ["input[value='Search'].search-button", "form[action*='search']:has(input[id='As']) input[value='Search']", "form:has(input[name='As']) input[value='Search']"],
+      "strategy": "css",
       "type": "button",
-      "description": "Advanced search button"
+      "description": "Advanced search button (in advanced search form)"
     },
     "searchResultsKeywordInput": {
-      "locator": "input[id='q'], input[name='q']",
-      "fallbackLocators": ["input[id='q']", "input[name='q']"],
-      "strategy": "placeholder",
-      "name": "Search store",
-      "exact": false,
+      "locator": "input[id='Q'], input[name='Q']",
+      "fallbackLocators": ["input[id='Q']", "input[name='Q']"],
+      "strategy": "css",
       "type": "textbox",
-      "description": "Search keyword input on results page"
+      "description": "Search keyword input on results page (advanced search form)"
+    },
+    "searchResultsHeaderInput": {
+      "locator": "input[id='small-searchterms'], input[name='q']",
+      "fallbackLocators": ["input[id='small-searchterms']", "input[name='q']"],
+      "strategy": "css",
+      "type": "textbox",
+      "description": "Search keyword input on results page (header search form)"
     },
     "breadcrumb": {
       "locator": ".breadcrumb, .breadcrumbs, [class*='breadcrumb']",
@@ -309,7 +236,7 @@
       "submitButton": "searchButton"
     },
     "advancedSearchForm": {
-      "locator": "form[action*='search']:has(input[id*='advs'])",
+      "locator": "form[action*='search']:has(input[id='As'])",
       "fields": ["advancedSearchCheckbox", "categoryDropdown", "manufacturerDropdown", "priceFromInput", "priceToInput", "searchInDescriptionCheckbox", "searchSubCategoriesCheckbox"],
       "submitButton": "advancedSearchButton"
     },

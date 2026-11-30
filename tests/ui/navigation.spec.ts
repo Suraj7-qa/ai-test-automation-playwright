@@ -23,49 +23,49 @@ test.describe('Authentication - Navigation Flow', () => {
     await page.context().clearCookies();
   });
 
-  test('DWS-TC-0014: Navigation from login to register page @regression', async () => {
+  test('DWS-TC-0014: Navigation from login to register page @regression', async ({ page }) => {
     await loginSteps.navigate();
     await loginSteps.clickRegister();
     await registerSteps.verifyPageLoaded();
     expect(page.url()).toContain('/register');
   });
 
-  test('DWS-TC-0015: Navigation from register to login page @regression', async () => {
+  test('DWS-TC-0015: Navigation from register to login page @regression', async ({ page }) => {
     await registerSteps.navigate();
     await registerSteps.clickLogin();
     await loginSteps.verifyPageLoaded();
     expect(page.url()).toContain('/login');
   });
 
-  test('Navigation from home to login page @regression', async () => {
+  test('Navigation from home to login page @regression', async ({ page }) => {
     await homeSteps.navigate();
     await homeSteps.clickLogin();
     await loginSteps.verifyPageLoaded();
     expect(page.url()).toContain('/login');
   });
 
-  test('Navigation from home to register page @regression', async () => {
+  test('Navigation from home to register page @regression', async ({ page }) => {
     await homeSteps.navigate();
     await homeSteps.clickRegister();
     await registerSteps.verifyPageLoaded();
     expect(page.url()).toContain('/register');
   });
 
-  test('Navigation from login to password recovery @regression', async () => {
+  test('Navigation from login to password recovery @regression', async ({ page }) => {
     await loginSteps.navigate();
     await loginSteps.clickForgotPassword();
     await recoverySteps.verifyPageLoaded();
     expect(page.url()).toContain('/passwordrecovery');
   });
 
-  test('Navigation from password recovery back to login @regression', async () => {
+  test('Navigation from password recovery back to login @regression', async ({ page }) => {
     await recoverySteps.navigate();
     await recoverySteps.clickBackToLogin();
     await loginSteps.verifyPageLoaded();
     expect(page.url()).toContain('/login');
   });
 
-  test('Full navigation cycle: Home -> Login -> Register -> Login -> Home @regression', async () => {
+  test('Full navigation cycle: Home -> Login -> Register -> Login -> Home @regression', async ({ page }) => {
     await homeSteps.navigate();
     await homeSteps.clickLogin();
     await loginSteps.verifyPageLoaded();
@@ -84,7 +84,7 @@ test.describe('Authentication - Navigation Flow', () => {
     await homeSteps.verifyUserLoggedOut();
   });
 
-  test('Verify all authentication pages accessible from home @smoke', async () => {
+  test('Verify all authentication pages accessible from home @smoke', async ({ page }) => {
     await homeSteps.navigate();
 
     // Test login page

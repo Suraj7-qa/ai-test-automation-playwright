@@ -1,96 +1,169 @@
-
-
-
-
-
-
-
-
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0B1220,45:123B5D,100:2563EB&text=AI-Powered%20Playwright%20Framework&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=End-to-End%20Test%20Automation%20%7C%20TypeScript%20%7C%20AI-Assisted%20QA&descAlignY=60&descSize=15&animation=fadeIn" alt="AI-Powered Playwright framework banner"/>
-🤖 AI-Powered Playwright Test Automation Framework
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=820&lines=373%2B+Automated+Tests+Across+18+Modules;20+Page+Objects+%7C+3-Layer+POM+Architecture;Desktop+%26+Mobile+Cross-Browser+Coverage;Smoke+%7C+Regression+%7C+Security+%7C+A11y;AI-Assisted+Development+with+Copilot+%2B+Claude+Code" alt="Animated framework highlights"/><p> <a href="https://github.com/Suraj7-qa/ai-test-automation-playwright"><img src="https://img.shields.io/badge/Explore%20Repository-GitHub-181717?style=for-the-badge&logo=github" alt="Explore repository"/></a> <a href="https://suraj7-qa.github.io/ai-test-automation-playwright/"><img src="https://img.shields.io/badge/Live%20HTML%20Report-View%20Report-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View live HTML report"/></a> </p></div><div align="center">\n\n[![Tests](https://img.shields.io/badge/Tests-373-blue?style=for-the-badge)](https://github.com/Suraj7-qa/ai-test-automation-playwright/tree/main/tests) [![Automated](https://img.shields.io/badge/Automated-100%25-brightgreen?style=for-the-badge)]() [![Coverage](https://img.shields.io/badge/Coverage-18%20Modules-orange?style=for-the-badge)]() [![Node](https://img.shields.io/badge/Node-18%2B-green?style=for-the-badge&logo=node.js)](https://nodejs.org) [![Playwright](https://img.shields.io/badge/Playwright-1.45%2B-blue?style=for-the-badge&logo=playwright)](https://playwright.dev) [![TypeScript](https://img.shields.io/badge/TypeScript-5.5-blue?style=for-the-badge&logo=typescript)](https://typescriptlang.org) [![GitHub Actions](https://img.shields.io/badge/CI-CD-GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions)](.github/workflows) [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)]()\n\n</div>
-Built with GitHub Copilot + Claude Code • AI-Assisted Development • Production-Ready
-
 <div align="center">
-Workflow Status
 
+# 🤖 AI-Powered Playwright Test Automation Framework
 
+### End-to-End Test Automation · TypeScript · AI-Assisted QA
 
+A modular Playwright framework built around a **3-layer Page Object Model**,  
+with JSON-based locators, reusable business actions, multi-browser execution, and CI/CD reporting.
 
+[![Tests](https://img.shields.io/badge/Tests-373-2563EB?style=flat-square)](https://github.com/Suraj7-qa/ai-test-automation-playwright/tree/main/tests)
+[![Automated](https://img.shields.io/badge/Automated-100%25-16A34A?style=flat-square)]()
+[![Coverage](https://img.shields.io/badge/Coverage-18%20Modules-D97706?style=flat-square)]()
+[![Node](https://img.shields.io/badge/Node-18%2B-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
+[![Playwright](https://img.shields.io/badge/Playwright-1.45%2B-2EAD33?style=flat-square&logo=playwright&logoColor=white)](https://playwright.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://typescriptlang.org)
+[![GitHub Actions](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)](.github/workflows)
+[![License](https://img.shields.io/badge/License-MIT-EAB308?style=flat-square)]()
+
+**[Explore Repository](https://github.com/Suraj7-qa/ai-test-automation-playwright)** ·
+**[View Live HTML Report](https://suraj7-qa.github.io/ai-test-automation-playwright/)**
+
+<br/>
+
+| **18 Modules** | **373+ Tests** | **20 POMs** | **5 Browser Projects** |
+|:---:|:---:|:---:|:---:|
+| Test coverage | Automated suite | Elements + Steps | Desktop + Mobile |
 
 </div>
-Framework at a glance — explore the architecture, coverage, execution commands, CI/CD workflow, and reporting capabilities below.
 
-<details> <summary><strong>🧭 Quick navigation</strong></summary>
-Project Overview
-Architecture
-Test Coverage Dashboard
-Quick Start
-Test Tags & Filtering
-Project Structure
-Page Object Model
-CI/CD Pipeline
-Live Reports
-Tech Stack
-Skills Demonstrated
-Documentation
-AI-Assisted Development
-</details>
-🎯 Project Overview
-Metric	Value
-Framework	Playwright + TypeScript
-Architecture	Page Object Model (JSON + TS) - 3 Layer
-Test Suites	18 Modules
-Test Cases	373+ (Smoke, Regression, Negative, Edge Cases, Boundary, Security, A11y)
-Page Objects	20 POMs (Elements + Steps)
-Browsers	Chromium, Firefox, WebKit, Mobile Chrome, Mobile Safari
-CI/CD	GitHub Actions (Multi-browser, Parallel)
-Reports	HTML, JSON, JUnit, Allure-ready
-AI Tools	GitHub Copilot, Copilot Chat, Copilot Edits, Claude Code
-🏗️ Architecture
-📊 Test Coverage Dashboard
-Complete Module Coverage (373+ Tests)
-Module	Test Files	Test Cases	Test Count	Key Tags
-🔐 Authentication	4	50 TCs	48	@smoke @regression @critical @negative
-📚 Books	1	42 TCs	42	@smoke @regression @negative
-💻 Computers	1	48 TCs	17	@smoke @regression @critical
-📱 Electronics	1	70 TCs	5	@smoke @regression
-🧭 Navigation	2	47 TCs	57	@smoke @regression
-🛒 Cart	1	24 TCs	14	@smoke @regression @critical @negative
-💳 Checkout	1	64 TCs	37	@smoke @regression @critical @negative
-🎁 Gift Cards	1	40 TCs	32	@smoke @regression @negative @boundary @a11y
-❤️ Wishlist	1	22 TCs	18	@smoke @regression @negative
-🔍 Search	1	40 TCs	40	@smoke @regression @negative @boundary @security @a11y
-🏠 Home	1	24 TCs	12	@smoke @regression
-👕 Apparel & Shoes	1	30 TCs	25	@smoke @regression
-💎 Jewelry	1	60 TCs	9	@smoke @regression
-🖥️ Digital Downloads	1	40 TCs	40	@smoke @regression
-👤 My Account	1	25 TCs	3	@smoke @regression
-🚪 Logout	1	5 TCs	6	@smoke @regression
-🔑 Password Recovery	1	7 TCs	8	@regression @negative
-📝 Register	1	16 TCs	19	@smoke @regression @negative
-TOTAL	20	640+ TCs	373	
-Authentication Module Detail (48 Tests)
-Flow	Test Case IDs	Tests	Tags
-Login	DWS-TC-0006–0010, 0014	15	@smoke @regression @critical @negative
-Register	DWS-TC-0001–0005, 0015	19	@smoke @regression @negative
-Password Recovery	DWS-TC-0012–0013	8	@regression @negative
-Logout	DWS-TC-0011	6	@smoke @regression
-Catalog Modules Detail
-Module	Test Case IDs	Tests	Coverage
-Books	DWS-BOOKS-001–042	42	Category, Product Detail, Cart, Email Friend, Compare, Reviews, Sort, Display, Price Filter, Breadcrumbs, Navigation, Search
-Computers	DWS-COMP-002–024	17	Subcategories, Desktop/Notebook/Accessories Catalog, Sort, Filters (Price, CPU, RAM), RAM Price Change, Configured Desktop Add to Cart, Cart Persistence
-Electronics	ELEC-003, 030–032	5	Category Access, Subcategory Links, Camera/Photo Price Filters (Under/Over 500)
-Navigation Module Detail (57 Tests)
-Area	Test Case IDs	Tests	Coverage
-Header Menu	DWS-NAV-001–015	15	All 7 Main Categories, 3 Computers Sub-categories, Top Links (Register, Login, Cart, Wishlist), Logo
-Sidebar	DWS-NAV-016–020	5	Categories Expansion, Sub-category Navigation, All Categories Present, Manufacturers/Newsletter Sections
-Footer	DWS-NAV-021–038	18	Information, Customer Service, My Account, Follow Us (Social + nopCommerce)
-Search	DWS-NAV-039–041	3	Valid/Invalid/Empty Search
-Breadcrumbs	DWS-NAV-042–044	4	Category/Sub-category Breadcrumbs, Home Navigation
-Cross-Module	DWS-NAV-045–047	3	Category Hopping, Cart Persistence, Session Persistence
-Auth Navigation	DWS-TC-0014–0015 + nav	9	Login↔Register↔Recovery↔Home Cycles
-🚀 Quick Start
+> **AI-Assisted Development:** Built with GitHub Copilot, Copilot Chat, Copilot Edits, and Claude Code.
+
+---
+
+## 🧭 Contents
+
+- [Project Overview](#-project-overview)
+- [Architecture](#-architecture)
+- [Test Coverage Dashboard](#-test-coverage-dashboard)
+- [Quick Start](#-quick-start)
+- [Test Tags & Filtering](#-test-tags--filtering)
+- [Project Structure](#-project-structure)
+- [Page Object Model](#-page-object-model---design-highlights)
+- [CI/CD Pipeline](#-cicd-pipeline)
+- [Live Reports](#-live-reports)
+- [Tech Stack](#-tech-stack)
+- [Skills Demonstrated](#-skills-demonstrated)
+- [Documentation](#-documentation)
+- [Contributing](#-contributing)
+- [License](#-license)
+- [Author](#-author)
+- [AI-Assisted Development](#-ai-assisted-development)
+
+---
+
+## 🎯 Project Overview
+
+| Metric | Value |
+|--------|-------|
+| **Framework** | Playwright + TypeScript |
+| **Architecture** | Page Object Model (JSON + TS) - 3 Layer |
+| **Test Suites** | 18 Modules |
+| **Test Cases** | 373+ (Smoke, Regression, Negative, Edge Cases, Boundary, Security, A11y) |
+| **Page Objects** | 20 POMs (Elements + Steps) |
+| **Browsers** | Chromium, Firefox, WebKit, Mobile Chrome, Mobile Safari |
+| **CI/CD** | GitHub Actions (Multi-browser, Parallel) |
+| **Reports** | HTML, JSON, JUnit, Allure-ready |
+| **AI Tools** | GitHub Copilot, Copilot Chat, Copilot Edits, Claude Code |
+
+---
+
+## 🏗️ Architecture
+
+```mermaid
+graph TB
+    subgraph "Test Layer"
+        A[Tests/*.spec.ts] --> B[Page Steps]
+    end
+
+    subgraph "Business Logic Layer"
+        B[Page Steps<br/>*.steps.ts] --> C[Page Elements<br/>*.json]
+        B --> D[Test Data<br/>data.json]
+        B --> E[Web Commons<br/>web-commons.ts]
+    end
+
+    subgraph "Infrastructure Layer"
+        E --> F[Playwright Core]
+        F --> G[Browsers: Cr, FF, WK, Mobile]
+        F --> H[Reporters: HTML, JSON, JUnit]
+    end
+
+    subgraph "CI/CD"
+        I[GitHub Actions] --> F
+        I --> J[Artifacts: Report, Video, Trace]
+        I --> K[GitHub Pages: Live Report]
+    end
+
+    style A fill:#e1f5fe
+    style B fill:#f3e5f5
+    style C fill:#fff3e0
+    style D fill:#e8f5e9
+    style E fill:#fce4ec
+    style I fill:#fff8e1
+```
+
+---
+
+## 📊 Test Coverage Dashboard
+
+### Complete Module Coverage (373+ Tests)
+
+| Module | Test Files | Test Cases | Test Count | Key Tags |
+|--------|------------|------------|------------|----------|
+| 🔐 **Authentication** | 4 | 50 TCs | 48 | `@smoke @regression @critical @negative` |
+| 📚 **Books** | 1 | 42 TCs | 42 | `@smoke @regression @negative` |
+| 💻 **Computers** | 1 | 48 TCs | 17 | `@smoke @regression @critical` |
+| 📱 **Electronics** | 1 | 70 TCs | 5 | `@smoke @regression` |
+| 🧭 **Navigation** | 2 | 47 TCs | 57 | `@smoke @regression` |
+| 🛒 **Cart** | 1 | 24 TCs | 14 | `@smoke @regression @critical @negative` |
+| 💳 **Checkout** | 1 | 64 TCs | 37 | `@smoke @regression @critical @negative` |
+| 🎁 **Gift Cards** | 1 | 40 TCs | 32 | `@smoke @regression @negative @boundary @a11y` |
+| ❤️ **Wishlist** | 1 | 22 TCs | 18 | `@smoke @regression @negative` |
+| 🔍 **Search** | 1 | 40 TCs | 40 | `@smoke @regression @negative @boundary @security @a11y` |
+| 🏠 **Home** | 1 | 24 TCs | 12 | `@smoke @regression` |
+| 👕 **Apparel & Shoes** | 1 | 30 TCs | 25 | `@smoke @regression` |
+| 💎 **Jewelry** | 1 | 60 TCs | 9 | `@smoke @regression` |
+| 🖥️ **Digital Downloads** | 1 | 40 TCs | 40 | `@smoke @regression` |
+| 👤 **My Account** | 1 | 25 TCs | 3 | `@smoke @regression` |
+| 🚪 **Logout** | 1 | 5 TCs | 6 | `@smoke @regression` |
+| 🔑 **Password Recovery** | 1 | 7 TCs | 8 | `@regression @negative` |
+| 📝 **Register** | 1 | 16 TCs | 19 | `@smoke @regression @negative` |
+| **TOTAL** | **20** | **640+ TCs** | **373** | |
+
+### Authentication Module Detail (48 Tests)
+
+| Flow | Test Case IDs | Tests | Tags |
+|------|---------------|-------|------|
+| **Login** | DWS-TC-0006–0010, 0014 | 15 | `@smoke @regression @critical @negative` |
+| **Register** | DWS-TC-0001–0005, 0015 | 19 | `@smoke @regression @negative` |
+| **Password Recovery** | DWS-TC-0012–0013 | 8 | `@regression @negative` |
+| **Logout** | DWS-TC-0011 | 6 | `@smoke @regression` |
+
+### Catalog Modules Detail
+
+| Module | Test Case IDs | Tests | Coverage |
+|--------|---------------|-------|----------|
+| **Books** | DWS-BOOKS-001–042 | 42 | Category, Product Detail, Cart, Email Friend, Compare, Reviews, Sort, Display, Price Filter, Breadcrumbs, Navigation, Search |
+| **Computers** | DWS-COMP-002–024 | 17 | Subcategories, Desktop/Notebook/Accessories Catalog, Sort, Filters (Price, CPU, RAM), RAM Price Change, Configured Desktop Add to Cart, Cart Persistence |
+| **Electronics** | ELEC-003, 030–032 | 5 | Category Access, Subcategory Links, Camera/Photo Price Filters (Under/Over 500) |
+
+### Navigation Module Detail (57 Tests)
+
+| Area | Test Case IDs | Tests | Coverage |
+|------|---------------|-------|----------|
+| **Header Menu** | DWS-NAV-001–015 | 15 | All 7 Main Categories, 3 Computers Sub-categories, Top Links (Register, Login, Cart, Wishlist), Logo |
+| **Sidebar** | DWS-NAV-016–020 | 5 | Categories Expansion, Sub-category Navigation, All Categories Present, Manufacturers/Newsletter Sections |
+| **Footer** | DWS-NAV-021–038 | 18 | Information, Customer Service, My Account, Follow Us (Social + nopCommerce) |
+| **Search** | DWS-NAV-039–041 | 3 | Valid/Invalid/Empty Search |
+| **Breadcrumbs** | DWS-NAV-042–044 | 4 | Category/Sub-category Breadcrumbs, Home Navigation |
+| **Cross-Module** | DWS-NAV-045–047 | 3 | Category Hopping, Cart Persistence, Session Persistence |
+| **Auth Navigation** | DWS-TC-0014–0015 + nav | 9 | Login↔Register↔Recovery↔Home Cycles |
+
+---
+
+## 🚀 Quick Start
+
+```bash
 # 1. Clone & Install
 git clone https://github.com/Suraj7-qa/ai-test-automation-playwright.git
 cd ai-test-automation-playwright
@@ -105,11 +178,17 @@ cp .env.example .env
 
 # 4. Run Tests
 npm test                    # All 169 tests (headless)
-npm run test:ui            # UI tests only
-npm run test:headed        # Watch browser
-npm run test:debug         # Debug mode
-npm run test:report        # View HTML report
-🏷️ Test Tags & Filtering
+npm run test:ui             # UI tests only
+npm run test:headed          # Watch browser
+npm run test:debug           # Debug mode
+npm run test:report          # View HTML report
+```
+
+---
+
+## 🏷️ Test Tags & Filtering
+
+```bash
 # Run smoke tests (critical path ~30 tests)
 npx playwright test --grep @smoke
 
@@ -136,7 +215,13 @@ npx playwright test tests/ui/books.spec.ts -g "DWS-BOOKS-009"
 # Run on specific browser
 npx playwright test --project=firefox
 npx playwright test --project=mobile-chrome
-📁 Project Structure
+```
+
+---
+
+## 📁 Project Structure
+
+```text
 ai-test-automation-playwright/
 ├── .github/
 │   └── workflows/
@@ -229,8 +314,15 @@ ai-test-automation-playwright/
 ├── package.json
 ├── .env.example
 └── README.md
-<details>\n<summary><strong>🎨 Explore Page Object Model implementation examples</strong></summary>\n\n## 🎨 Page Object Model - Design Highlights
-1. Locator-First Approach (JSON)
+```
+
+---
+
+## 🎨 Page Object Model - Design Highlights
+
+### 1. **Locator-First Approach (JSON)**
+
+```json
 // page-objects/page-elements/books-page.json
 {
   "productList": {
@@ -248,25 +340,33 @@ ai-test-automation-playwright/
     "description": "Sort products dropdown"
   }
 }
-2. Business Actions (TypeScript)
+```
+
+### 2. **Business Actions (TypeScript)**
+
+```typescript
 // page-objects/page-steps/books-steps.ts
 export class BooksPageSteps {
   async addToCartFromCategory(productName: string): Promise<void> {
     await this.webCommons.click(this.getAddToCartButton(productName));
     await this.webCommons.waitForNotification('added to your shopping cart');
   }
-  
+
   async sortBy(option: string): Promise<void> {
     await this.webCommons.selectOption(this.elements.sortByDropdown, option);
     await this.webCommons.waitForPageLoad();
   }
-  
+
   async filterByPrice(range: string): Promise<void> {
     await this.webCommons.click(this.getPriceFilterRadio(range));
     await this.webCommons.waitForPageLoad();
   }
 }
-3. Test Data Driven
+```
+
+### 3. **Test Data Driven**
+
+```json
 // testdata/ui/data.json
 {
   "validUser": {
@@ -285,8 +385,13 @@ export class BooksPageSteps {
     "desktops": { "basePrice": "1490.00", "ramOptions": ["2 GB", "4 GB", "8 GB"] }
   }
 }
----\n\n</details>\n\n---\n\n## 🔄 CI/CD Pipeline
+```
 
+---
+
+## 🔄 CI/CD Pipeline
+
+```yaml
 # .github/workflows/playwright.yml
 name: 🧪 Playwright Tests
 
@@ -348,85 +453,114 @@ jobs:
       - run: |
           echo "## 🧪 Test Summary" >> $GITHUB_STEP_SUMMARY
           # Generate markdown table of results
-Pipeline Features
-✅ 5-Browser Matrix (Desktop + Mobile)
-✅ Parallel Execution (fullyParallel: true)
-✅ Retries on CI (2 retries for flakiness)
-✅ Artifacts (HTML, Videos, Traces, Screenshots)
-✅ Scheduled Runs (Daily 2 AM regression)
-✅ PR Checks (Block merge on failure)
-✅ Manual Dispatch (Custom browser/tags)
-✅ GitHub Pages Deploy (Live HTML report)
-📈 Live Reports
-Report	Access
-📊 HTML Report	npm run test:report or GitHub Pages
-📹 Videos	test-results/ (on failure)
-🔍 Traces	test-results/ (on first retry)
-📋 JUnit XML	test-results/results.xml (CI integration)
-📊 JSON Results	test-results/results.json (Custom dashboards)
-📋 PR Summary	Auto-comment on every PR
-🛠️ Tech Stack
-Category	Tools
-Testing	Playwright 1.45+, TypeScript 5.5
-Architecture	Page Object Model, JSON Locators
-Data	JSON-driven, Environment-based
-CI/CD	GitHub Actions, Multi-browser matrix
-Reporting	HTML, JSON, JUnit, Allure-ready
-AI Assistance	GitHub Copilot, Copilot Chat, Copilot Edits
-Code Quality	ESLint, TypeScript strict mode
-🎯 Skills Demonstrated
-✅ Test Architecture - Scalable POM with separation of concerns
-✅ Locator Strategy - Resilient selectors (data-testid → ARIA → CSS)
-✅ Data-Driven Testing - External test data, environment configs
-✅ Cross-Browser Testing - 5 browser projects including mobile
-✅ CI/CD Engineering - GitHub Actions, artifacts, scheduling, Pages
-✅ AI-Assisted Development - Copilot for generation, refactoring, docs
-✅ Documentation - Comprehensive README, runbooks, test plans
-✅ Best Practices - Retries, timeouts, parallel execution, cleanup
-📚 Documentation
-Document	Description
-📖 Docs Index
-Overview & Navigation
-📋 Test Plan
-Strategy, Scope, Schedule, Risks
-🔗 Traceability Matrix
-Requirements ↔ Test Cases
-🏃 Local Execution
-Run locally (headed, debug, tags)
-🔄 CI/CD Execution
-GitHub Actions, GitLab, Azure DevOps
-🐛 Debug Failures
-Flaky tests, locators, common issues
-🤝 Contributing
-Fork the repository
-Create feature branch (git checkout -b feature/amazing-feature)
-Commit changes (git commit -m 'Add amazing feature')
-Push to branch (git push origin feature/amazing-feature)
-Open Pull Request
-📄 License
-MIT License - see LICENSE for details.
+```
 
-👨‍💻 Author
-Suraj Navgire - QA Automation Engineer
-🔗 GitHub • LinkedIn • ✉️ surajnavgire092@gmail.com
+### Pipeline Features
 
-📈 GitHub Activity
-<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Suraj7-qa&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph"/></div>
-🤖 AI-Assisted Development
-This framework was built using a multi-agent AI workflow:
+- ✅ **5-Browser Matrix** (Desktop + Mobile)
+- ✅ **Parallel Execution** (fullyParallel: true)
+- ✅ **Retries on CI** (2 retries for flakiness)
+- ✅ **Artifacts** (HTML, Videos, Traces, Screenshots)
+- ✅ **Scheduled Runs** (Daily 2 AM regression)
+- ✅ **PR Checks** (Block merge on failure)
+- ✅ **Manual Dispatch** (Custom browser/tags)
+- ✅ **GitHub Pages Deploy** (Live HTML report)
 
-Tool	Role
-GitHub Copilot	Code generation, refactoring, test writing, docs
-Copilot Chat	Architecture decisions, debugging, explanations
-Copilot Edits	Multi-file refactoring, batch updates
-Claude Code	Complex problem solving, framework design, CI/CD, traceability
+---
+
+## 📈 Live Reports
+
+| Report | Access |
+|--------|--------|
+| 📊 **HTML Report** | `npm run test:report` or [GitHub Pages](https://suraj7-qa.github.io/ai-test-automation-playwright/) |
+| 📹 **Videos** | `test-results/` (on failure) |
+| 🔍 **Traces** | `test-results/` (on first retry) |
+| 📋 **JUnit XML** | `test-results/results.xml` (CI integration) |
+| 📊 **JSON Results** | `test-results/results.json` (Custom dashboards) |
+| 📋 **PR Summary** | Auto-comment on every PR |
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Tools |
+|----------|-------|
+| **Testing** | Playwright 1.45+, TypeScript 5.5 |
+| **Architecture** | Page Object Model, JSON Locators |
+| **Data** | JSON-driven, Environment-based |
+| **CI/CD** | GitHub Actions, Multi-browser matrix |
+| **Reporting** | HTML, JSON, JUnit, Allure-ready |
+| **AI Assistance** | GitHub Copilot, Copilot Chat, Copilot Edits |
+| **Code Quality** | ESLint, TypeScript strict mode |
+
+---
+
+## 🎯 Skills Demonstrated
+
+- ✅ **Test Architecture** - Scalable POM with separation of concerns
+- ✅ **Locator Strategy** - Resilient selectors (data-testid → ARIA → CSS)
+- ✅ **Data-Driven Testing** - External test data, environment configs
+- ✅ **Cross-Browser Testing** - 5 browser projects including mobile
+- ✅ **CI/CD Engineering** - GitHub Actions, artifacts, scheduling, Pages
+- ✅ **AI-Assisted Development** - Copilot for generation, refactoring, docs
+- ✅ **Documentation** - Comprehensive README, runbooks, test plans
+- ✅ **Best Practices** - Retries, timeouts, parallel execution, cleanup
+
+---
+
+## 📚 Documentation
+
+| Document | Description |
+|----------|-------------|
+| [📖 Docs Index](./docs/index.md) | Overview & Navigation |
+| [📋 Test Plan](./docs/Test-Plan-E2E.md) | Strategy, Scope, Schedule, Risks |
+| [🔗 Traceability Matrix](./docs/Traceability-Matrix.md) | Requirements ↔ Test Cases |
+| [🏃 Local Execution](./docs/runbooks/local-execution.md) | Run locally (headed, debug, tags) |
+| [🔄 CI/CD Execution](./docs/runbooks/ci-execution.md) | GitHub Actions, GitLab, Azure DevOps |
+| [🐛 Debug Failures](./docs/runbooks/debug-failures.md) | Flaky tests, locators, common issues |
+
+---
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit changes (`git commit -m 'Add amazing feature'`)
+4. Push to branch (`git push origin feature/amazing-feature`)
+5. Open Pull Request
+
+---
+
+## 📄 License
+
+MIT License - see [LICENSE](LICENSE) for details.
+
+---
+
+## 👨‍💻 Author
+
+**Suraj Navgire** - QA Automation Engineer  
+🔗 [GitHub](https://github.com/Suraj7-qa) • [LinkedIn](https://linkedin.com/in/surajnavgire) • ✉️ surajnavgire092@gmail.com
+
+---
+
+## 🤖 AI-Assisted Development
+
+This framework was built using a **multi-agent AI workflow**:
+
+| Tool | Role |
+|------|------|
+| **GitHub Copilot** | Code generation, refactoring, test writing, docs |
+| **Copilot Chat** | Architecture decisions, debugging, explanations |
+| **Copilot Edits** | Multi-file refactoring, batch updates |
+| **Claude Code** | Complex problem solving, framework design, CI/CD, traceability |
+
+---
+
 <div align="center">
-⭐ Star this repo if you find it useful!
 
-Built with ❤️ and GitHub Copilot + Claude Code
+**⭐ Star this repo if you find it useful!**
+
+*Built with ❤️ and GitHub Copilot + Claude Code*
 
 </div>
-
-
-
-

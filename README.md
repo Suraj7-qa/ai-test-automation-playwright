@@ -561,6 +561,6 @@ This framework was built using a **multi-agent AI workflow**:
 
 **⭐ Star this repo if you find it useful!**
 
-*Built with ❤️ and GitHub Copilot + Claude Code*
+*Built with ❤️ and Claude Code + GitHub Copilot  *
 
 </div>

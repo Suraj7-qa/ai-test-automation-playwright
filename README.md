@@ -1,15 +1,15 @@
 # 🤖 AI-Powered Playwright Test Automation Framework
 
-[![Tests](https://img.shields.io/badge/Tests-169-blue?style=for-the-badge)](https://github.com/Suraj7-qa/ai-test-automation-playwright/tree/main/tests)
+[![Tests](https://img.shields.io/badge/Tests-373-blue?style=for-the-badge)](https://github.com/Suraj7-qa/ai-test-automation-playwright/tree/main/tests)
 [![Automated](https://img.shields.io/badge/Automated-100%25-brightgreen?style=for-the-badge)]()
-[![Coverage](https://img.shields.io/badge/Coverage-Auth%20%7C%20Catalog%20%7C%20Cart%20%7C%20Checkout%20%7C%20Nav-orange?style=for-the-badge)]()
+[![Coverage](https://img.shields.io/badge/Coverage-18%20Modules-orange?style=for-the-badge)]()
 [![Node](https://img.shields.io/badge/Node-18%2B-green?style=for-the-badge&logo=node.js)](https://nodejs.org)
 [![Playwright](https://img.shields.io/badge/Playwright-1.45%2B-blue?style=for-the-badge&logo=playwright)](https://playwright.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.5-blue?style=for-the-badge&logo=typescript)](https://typescriptlang.org)
 [![GitHub Actions](https://img.shields.io/badge/CI-CD-GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions)](.github/workflows)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)]()
 
-> **Built with GitHub Copilot** • **AI-Assisted Development** • **Production-Ready**
+> **Built with GitHub Copilot + Claude Code** • **AI-Assisted Development** • **Production-Ready**
 
 ---
 
@@ -18,13 +18,14 @@
 | Metric | Value |
 |--------|-------|
 | **Framework** | Playwright + TypeScript |
-| **Architecture** | Page Object Model (JSON + TS) |
-| **Test Suites** | 7 Modules |
-| **Test Cases** | 169+ (Smoke, Regression, Negative, Edge Cases) |
+| **Architecture** | Page Object Model (JSON + TS) - 3 Layer |
+| **Test Suites** | 18 Modules |
+| **Test Cases** | 373+ (Smoke, Regression, Negative, Edge Cases, Boundary, Security, A11y) |
+| **Page Objects** | 20 POMs (Elements + Steps) |
 | **Browsers** | Chromium, Firefox, WebKit, Mobile Chrome, Mobile Safari |
 | **CI/CD** | GitHub Actions (Multi-browser, Parallel) |
 | **Reports** | HTML, JSON, JUnit, Allure-ready |
-| **AI Tools** | GitHub Copilot, Copilot Chat, Copilot Edits |
+| **AI Tools** | GitHub Copilot, Copilot Chat, Copilot Edits, Claude Code |
 
 ---
 
@@ -66,15 +67,28 @@ graph TB
 
 ## 📊 Test Coverage Dashboard
 
-### Complete Module Coverage (169+ Tests)
+### Complete Module Coverage (373+ Tests)
 | Module | Test Files | Test Cases | Test Count | Key Tags |
 |--------|------------|------------|------------|----------|
-| 🔐 **Authentication** | 4 | 15 TCs | 48 | `@smoke @regression @critical @negative` |
+| 🔐 **Authentication** | 4 | 50 TCs | 48 | `@smoke @regression @critical @negative` |
 | 📚 **Books** | 1 | 42 TCs | 42 | `@smoke @regression @negative` |
-| 💻 **Computers** | 1 | 17 TCs | 17 | `@smoke @regression @critical` |
-| 📱 **Electronics** | 1 | 5 TCs | 5 | `@smoke @regression` |
-| 🧭 **Navigation** | 2 | 57 TCs | 57 | `@smoke @regression` |
-| **TOTAL** | **9** | **136 TCs** | **169** | |
+| 💻 **Computers** | 1 | 48 TCs | 17 | `@smoke @regression @critical` |
+| 📱 **Electronics** | 1 | 70 TCs | 5 | `@smoke @regression` |
+| 🧭 **Navigation** | 2 | 47 TCs | 57 | `@smoke @regression` |
+| 🛒 **Cart** | 1 | 24 TCs | 14 | `@smoke @regression @critical @negative` |
+| 💳 **Checkout** | 1 | 64 TCs | 37 | `@smoke @regression @critical @negative` |
+| 🎁 **Gift Cards** | 1 | 40 TCs | 32 | `@smoke @regression @negative @boundary @a11y` |
+| ❤️ **Wishlist** | 1 | 22 TCs | 18 | `@smoke @regression @negative` |
+| 🔍 **Search** | 1 | 40 TCs | 40 | `@smoke @regression @negative @boundary @security @a11y` |
+| 🏠 **Home** | 1 | 24 TCs | 12 | `@smoke @regression` |
+| 👕 **Apparel & Shoes** | 1 | 30 TCs | 25 | `@smoke @regression` |
+| 💎 **Jewelry** | 1 | 60 TCs | 9 | `@smoke @regression` |
+| 🖥️ **Digital Downloads** | 1 | 40 TCs | 40 | `@smoke @regression` |
+| 👤 **My Account** | 1 | 25 TCs | 3 | `@smoke @regression` |
+| 🚪 **Logout** | 1 | 5 TCs | 6 | `@smoke @regression` |
+| 🔑 **Password Recovery** | 1 | 7 TCs | 8 | `@regression @negative` |
+| 📝 **Register** | 1 | 16 TCs | 19 | `@smoke @regression @negative` |
+| **TOTAL** | **20** | **640+ TCs** | **373** | |
 
 ### Authentication Module Detail (48 Tests)
 | Flow | Test Case IDs | Tests | Tags |
@@ -177,7 +191,7 @@ ai-test-automation-playwright/
 │   │   └── index.ts
 │   └── api/
 ├── page-objects/
-│   ├── page-elements/              # 🎯 Locator Definitions (JSON)
+│   ├── page-elements/              # 🎯 Locator Definitions (JSON) - 20 files
 │   │   ├── login-page.json
 │   │   ├── register-page.json
 │   │   ├── home-page.json
@@ -186,9 +200,17 @@ ai-test-automation-playwright/
 │   │   ├── book-product-detail-page.json
 │   │   ├── computers-page.json
 │   │   ├── electronics-page.json
+│   │   ├── apparel-shoes-page.json
+│   │   ├── jewelry-page.json
+│   │   ├── digital-downloads-page.json
+│   │   ├── gift-cards-page.json
+│   │   ├── wishlist-page.json
+│   │   ├── search-page.json
 │   │   ├── cart-page.json
-│   │   └── checkout-page.json
-│   ├── page-steps/                 # ⚡ Business Actions (TypeScript)
+│   │   ├── checkout-page.json
+│   │   ├── my-account-page.json
+│   │   └── navigation-page.json
+│   ├── page-steps/                 # ⚡ Business Actions (TypeScript) - 20 files
 │   │   ├── login-steps.ts
 │   │   ├── register-steps.ts
 │   │   ├── home-steps.ts
@@ -196,8 +218,16 @@ ai-test-automation-playwright/
 │   │   ├── books-steps.ts
 │   │   ├── computers-steps.ts
 │   │   ├── electronics-steps.ts
+│   │   ├── apparel-shoes-steps.ts
+│   │   ├── jewelry-steps.ts
+│   │   ├── digital-downloads-steps.ts
+│   │   ├── gift-cards-steps.ts
+│   │   ├── wishlist-steps.ts
+│   │   ├── search-steps.ts
 │   │   ├── cart-steps.ts
 │   │   ├── checkout-steps.ts
+│   │   ├── my-account-steps.ts
+│   │   ├── navigation-steps.ts
 │   │   └── index.ts
 │   └── index.ts
 ├── testdata/
@@ -215,8 +245,14 @@ ai-test-automation-playwright/
 │   │   ├── books.spec.ts           # 42 tests
 │   │   ├── computers.spec.ts       # 17 tests
 │   │   ├── electronics.spec.ts     # 5 tests
-│   │   ├── cart.spec.ts            # (planned)
-│   │   └── checkout.spec.ts        # (planned)
+│   │   ├── apparel-shoes.spec.ts   # 25 tests
+│   │   ├── jewelry.spec.ts         # 9 tests
+│   │   ├── digital-downloads.spec.ts # 40 tests
+│   │   ├── gift-cards.spec.ts      # 32 tests
+│   │   ├── wishlist.spec.ts        # 18 tests
+│   │   ├── search.spec.ts          # 40 tests
+│   │   ├── cart.spec.ts            # 14 tests
+│   │   └── checkout.spec.ts        # 37 tests
 │   └── api/
 ├── docs/                           # 📚 Documentation
 │   ├── index.md
@@ -461,10 +497,23 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
+## 🤖 AI-Assisted Development
+
+This framework was built using a **multi-agent AI workflow**:
+
+| Tool | Role |
+|------|------|
+| **GitHub Copilot** | Code generation, refactoring, test writing, docs |
+| **Copilot Chat** | Architecture decisions, debugging, explanations |
+| **Copilot Edits** | Multi-file refactoring, batch updates |
+| **Claude Code** | Complex problem solving, framework design, CI/CD, traceability |
+
+---
+
 <div align="center">
 
 **⭐ Star this repo if you find it useful!**
 
-*Built with ❤️ and Claude Code & GitHub Copilot*
+*Built with ❤️ and GitHub Copilot + Claude Code*
 
 </div>

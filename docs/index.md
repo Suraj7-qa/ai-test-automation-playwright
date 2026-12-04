@@ -11,8 +11,9 @@ Welcome to the AI-Powered Playwright Test Automation Framework documentation.
 | [🏃 Local Execution](./runbooks/local-execution.md) | Run tests locally (headed, debug, tags) | Developers, QA |
 | [🔄 CI/CD Execution](./runbooks/ci-execution.md) | GitHub Actions, GitLab CI, Azure DevOps | DevOps, QA Leads |
 | [🐛 Debug Failures](./runbooks/debug-failures.md) | Troubleshooting flaky tests, locators, common issues | QA Engineers |
-| [📋 Test Plan](./Test-Plan-E2E.md) | E2E strategy, scope, schedule, risks, reporting | QA Leads, Managers |
-| [🔗 Traceability Matrix](./Traceability-Matrix.md) | Requirements ↔ Test Cases mapping | QA, Business Analysts |
+| [📋 Test Plan](./Test-Plan-E2E.docx) | E2E strategy, scope, schedule, risks, reporting | QA Leads, Managers |
+| [🔗 Traceability Matrix](./traceability-matrix.xlsx) | Requirements ↔ Test Cases mapping | QA, Business Analysts |
+| [🐛 Bug Reports](./bug-reports/bugs.xlsx) | Bug tracking with severity/priority/status | QA, Developers |
 
 ---
 
@@ -50,20 +51,25 @@ Welcome to the AI-Powered Playwright Test Automation Framework documentation.
 
 ---
 
-## 📊 Test Coverage Summary (169 Tests)
+## 📊 Test Coverage Summary (599 Test Cases)
 
-| Module | Test File | Tests | Test Case IDs |
-|--------|-----------|-------|---------------|
-| **Authentication** | login.spec.ts | 15 | DWS-TC-0006–0010, 0014 |
-| **Authentication** | register.spec.ts | 19 | DWS-TC-0001–0005, 0015 |
-| **Authentication** | logout.spec.ts | 6 | DWS-TC-0011 |
-| **Authentication** | password-recovery.spec.ts | 8 | DWS-TC-0012–0013 |
-| **Books** | books.spec.ts | 42 | DWS-BOOKS-001–042 |
-| **Computers** | computers.spec.ts | 17 | DWS-COMP-002–024 |
-| **Electronics** | electronics.spec.ts | 5 | ELEC-003, 030–032 |
-| **Navigation** | navigation.spec.ts | 47 | DWS-NAV-001–047 |
-| **Navigation** | navigation-module.spec.ts | 10 | DWS-TC-0014–0015 + nav flows |
-| **TOTAL** | **9 files** | **169** | **136 unique TCs** |
+| Module | Test Cases (Workbook) | Test Case ID Range |
+|--------|----------------------|-------------------|
+| **Authentication** | 49 | DWS-TC-0001–0049 |
+| **Home** | 24 | DWS-HOME-001–024 |
+| **Navigation** | 47 | DWS-NAV-001–047 |
+| **Search** | 40 | DWS-SRCH-001–040 |
+| **Books** | 40 | DWS-BOOKS-001–040 |
+| **Computers** | 48 | DWS-COMP-001–048 |
+| **Electronics** | 70 | ELEC-001–070 |
+| **Apparel & Shoes** | 30 | DWS-APPAREL-001–030 |
+| **Digital Downloads** | 40 | DD-001–040 |
+| **Jewelry** | 60 | DWS-JEW-001–060 |
+| **Gift Cards** | 40 | DWS-GC-001–040 |
+| **Wishlist** | 22 | DWS-WISH-001–022 |
+| **Checkout** | 64 | DWS-CHK-001–064 |
+| **My Account** | 25 | DWS-MYACC-001–025 |
+| **TOTAL** | **14 modules** | **599 test cases** |
 
 ---
 
